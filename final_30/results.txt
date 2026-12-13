@@ -1,0 +1,21 @@
+Сетевой прогон DummyJSON 13.12.2026
+Python 3.12.8, pytest 9.0.2, httpx 0.28.1, Windows.
+Первый прогон: 15 passed, 1 failed, 0 skipped за 9,63 с. TC08 завершился сбросом TLS-соединения (WinError 10054) до HTTP-ответа.
+Повторный прогон без изменений тестов: 16 passed, 0 failed, 0 skipped за 4,20 с.
+
+PASS test_doc_pages[01-auth-page] (0.530 с)
+PASS test_doc_pages[02-users-page] (0.095 с)
+PASS test_doc_pages[03-products-page] (0.088 с)
+PASS test_04_login (0.253 с)
+PASS test_05_wrong_password (0.247 с)
+PASS test_06_profile (0.433 с)
+PASS test_07_no_token (0.509 с)
+PASS test_08_invalid_token (0.495 с)
+PASS test_09_refresh (0.441 с)
+PASS test_10_user (0.172 с)
+PASS test_11_add_user (0.169 с)
+PASS test_12_update_user (0.187 с)
+PASS test_13_product (0.069 с)
+PASS test_14_categories (0.168 с)
+PASS test_15_category_filter (0.173 с)
+PASS test_16_product_list (0.078 с)
