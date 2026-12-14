@@ -1,0 +1,92 @@
+[
+  {
+    "path": "/docs/auth",
+    "attempts": 5,
+    "success": 5,
+    "errors": 0,
+    "error_types": [],
+    "samples_ms": [
+      22.79,
+      21.9,
+      28.25,
+      28.14,
+      30.14
+    ],
+    "mean_ms": 26.24,
+    "median_ms": 28.14,
+    "p95_ms": 30.14,
+    "max_ms": 30.14
+  },
+  {
+    "path": "/docs/users",
+    "attempts": 5,
+    "success": 5,
+    "errors": 0,
+    "error_types": [],
+    "samples_ms": [
+      30.01,
+      19.8,
+      20.75,
+      20.59,
+      29.77
+    ],
+    "mean_ms": 24.18,
+    "median_ms": 20.75,
+    "p95_ms": 30.01,
+    "max_ms": 30.01
+  },
+  {
+    "path": "/docs/products",
+    "attempts": 5,
+    "success": 5,
+    "errors": 0,
+    "error_types": [],
+    "samples_ms": [
+      19.99,
+      23.72,
+      19.98,
+      19.29,
+      21.61
+    ],
+    "mean_ms": 20.92,
+    "median_ms": 19.99,
+    "p95_ms": 23.72,
+    "max_ms": 23.72
+  },
+  {
+    "path": "/products/1",
+    "attempts": 5,
+    "success": 5,
+    "errors": 0,
+    "error_types": [],
+    "samples_ms": [
+      27.9,
+      28.42,
+      28.65,
+      19.38,
+      18.24
+    ],
+    "mean_ms": 24.52,
+    "median_ms": 27.9,
+    "p95_ms": 28.65,
+    "max_ms": 28.65
+  },
+  {
+    "path": "/products",
+    "attempts": 5,
+    "success": 5,
+    "errors": 0,
+    "error_types": [],
+    "samples_ms": [
+      17.69,
+      18.07,
+      17.78,
+      17.88,
+      16.85
+    ],
+    "mean_ms": 17.65,
+    "median_ms": 17.78,
+    "p95_ms": 18.07,
+    "max_ms": 18.07
+  }
+]
