@@ -2,7 +2,9 @@
 
 Финальное задание КТ № 9 на 30 баллов. Три страницы документации и сценарии REST API для авторизации, пользователей и товаров.
 
-[Презентация с результатами и замерами](final_30/presentation.pptx) · [Наблюдения](final_30/observations.md) · [Сетевой сбой и замечания](final_30/bug_reports.md)
+**[Скачать презентацию (PPTX)](final_30/presentation.pptx?raw=true)** · **[Скачать весь проект с презентацией (ZIP)](downloads/KT9-final-30-GitHub.zip?raw=true)**
+
+[Наблюдения](final_30/observations.md) · [Сетевой сбой и замечания](final_30/bug_reports.md)
 
 ## Результаты на ноутбуке 13.12.2026
 
